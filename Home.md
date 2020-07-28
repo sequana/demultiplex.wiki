@@ -3,6 +3,6 @@ Welcome to the sequana_demultiplex wiki!
 For general information, please check the [REAME page](https://github.com/sequana/sequana_demultiplex) of the pipeline itself. 
 
 
-* [[Configuration]]
+* [[Usage and parameters]]
 * [[Check list]]
 * [[Troubleshooting]] 
