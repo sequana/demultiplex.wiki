@@ -5,4 +5,5 @@ For general information, please check the [README page](https://github.com/sequa
 
 * [[Usage and parameters]]
 * [[Check list]]
+* [[Test Cases]]
 * [[Troubleshooting]] 
