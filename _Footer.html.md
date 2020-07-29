@@ -1,3 +1,1 @@
-<div style="background-color:black">
-This pipeline is part of the <a href="https://sequana.readthedocs.io">Sequana</a> project. If you use this pipeline, please consider citing us. Visit the <a href="https://github.com/sequana/sequana_demultiplex>" How to cite ? section</a>. You may also visit the pipeline page and <a href="https://github.com/sequana/sequana_demultiplex/stargazers">star us</a>. 
-</div>
+This pipeline is part of the <a href="https://sequana.readthedocs.io">Sequana</a> project. If you use sequana_demultiplex, please consider citing us. Visit the <a href="https://github.com/sequana/sequana_demultiplex"> How to cite ? section</a>. You may also visit the <a href="https://github.com/sequana/sequana_demultiplex">pipeline page</a> and <a href="https://github.com/sequana/sequana_demultiplex/stargazers">star us</a>. 
