@@ -1,9 +1,11 @@
 # check list
 
-Before starting the pipeline, you can avoid most of the following errors by checking your input Sample sheet.
+## the samplesheet
+Before starting the pipeline, you can avoid most of the following errors by checking your input Sample sheet. With the newest version of the pipeline, this is check when initiation and creating the pipeline. Yet, you can do it yourself using this standalone application:
 
-use this script installed with the pipeline:
+    sequana_check_samplesheet --input SampleSheet.csv
 
-    sequana_check_sample_sheet --input SampleSheet.csv
+## the results
 
-Then, once you get the final summary.html check the two plots generated for you
+Once the pipeline has finished, just open the summary.html file and check out the images
+
