@@ -35,7 +35,7 @@ If everything is fine, you can clean up the directory as follows:
 
 Here below we provide a link towards an example. From there you should get a quick overview of the quality of the demultiplexing and whether an index is missing in the samplesheet or a lane has poor yield.
 
-(HTML example)[https://biomics.pasteur.fr/drylab/sequana/sequana_demultiplex/summary.html]
+[HTML example](https://biomics.pasteur.fr/drylab/sequana/sequana_demultiplex/summary.html)
 
 The option **--merging-strategy** is important. NextSeq sequencer users should merge the lanes. HiSeq users should not (in general). This strategy can be either 'merge' or 'none'. If you wish to merge several lanes (e.g 1 with 2 and 3 with 4), please contact us via the issue page. 
 
