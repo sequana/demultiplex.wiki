@@ -20,8 +20,22 @@ Once **sequana_demultiplex** is installed (as explained on the main page), you f
 then execute the pipeline:
 
     cd demultiplex
-    srun -c 1 sh demultiplex.sh
-    # or just type 'sh demultiplex.sh' locally
+    sh demultiplex.sh  # on your laptop !! beware that you need lots of memory
+
+the last command will execute a snakemake pipeline locally. If you are on a SLURM cluster, the script demultiplex.sh should already incorporate the slurm options and you just need to type:
+
+    cd demultiplex 
+    srun -c 1 sh demultiplex.sh  
+    # or sbatch -c 1 --wrap "sh demultiplex.sh"
+
+In both cases, once done, go to the output directory (fastq/) and open the *summary.html* file. 
+If everything is fine, you can clean up the directory as follows:
+
+    make clean
+
+In the summary.html file, you entry point looks like in the following image. From there you get a quick overview of the quality of the run. You can find links to individual fastqc report as well as a multiqc report:
+
+
 
 The option **--merging-strategy** is important. NextSeq sequencer users should merge the lanes. HiSeq users should not (in general). This strategy can be either 'merge' or 'none'. If you wish to merge several lanes (e.g 1 with 2 and 3 with 4), please contact us via the issue page. 
 
