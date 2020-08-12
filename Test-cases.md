@@ -15,7 +15,7 @@ TaoP10,TaoP10,,GTGAAA,GTGAAA,
 
 |     Undetermined indices            |    Reads per sample (and undertermined)           |
 :------------------------------------:|:--------------------------------------------------:
-|  ![](https://tinyurl.com/y532jwmt)  |                ![](https://tinyurl.com/y3ktdyht)  |
+|  ![](https://tinyurl.com/y532jwmt)  |      ![](https://tinyurl.com/y3ktdyht)            |
 
 
 
