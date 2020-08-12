@@ -9,13 +9,13 @@ LMD666,LMD666,,CATTTT,CATTTT,
 TaoP3,TaoP3,,ACAGTG,ACAGTG,
 TaoP10,TaoP10,,GTGAAA,GTGAAA,
 ```
-|     Undetermined indices            |    Reads per sample (and undertermined)           |
-:------------------------------------:|:--------------------------------------------------:
-|  ![](https://tinyurl.com/y6kfp4dt)  |   ![](https://tinyurl.com/yy7vj4uk)               |
+|     Undetermined indices            |    Reads per sample (and undetermined)         |
+:------------------------------------:|:-----------------------------------------------:
+|  ![](https://tinyurl.com/y6kfp4dt)  |   ![](https://tinyurl.com/yy7vj4uk)            |
 
-|     Undetermined indices            |    Reads per sample (and undertermined)           |
-:------------------------------------:|:--------------------------------------------------:
-|  ![](https://tinyurl.com/y532jwmt)  |      ![](https://tinyurl.com/y3ktdyht)            |
+|     Undetermined indices            |    Reads per sample (and undetermined)          |
+:------------------------------------:|:------------------------------------------------:
+|  ![](https://tinyurl.com/y532jwmt)  |      ![](https://tinyurl.com/y3ktdyht)          |
 
 
 
