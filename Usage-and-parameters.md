@@ -15,7 +15,7 @@ There are lots of resources online. We provide this page: https://biomics.pasteu
 
 Once **sequana_demultiplex** is installed (as explained on the main page), you first need to  initialise the pipeline as follows:
 
-    sequana_demultiplex --samplesheet SampleSheet.csv --bcl-directory raw_data_path --merging-strategy merge
+    sequana_demultiplex --sample-sheet SampleSheet.csv --bcl-directory raw_data_path --merging-strategy merge
 
 then execute the pipeline:
 
