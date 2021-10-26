@@ -21,5 +21,14 @@ with indices that do not correspond to those provided in the samplesheet. Here, 
 :------------------------------------:|:------------------------------------------------------:
 |  ![](https://tinyurl.com/y532jwmt)  |      ![](https://tinyurl.com/y3ktdyht)                |
 
+# Example of a faulty lane
 
+In this set of plots, the first one shows a possible faulty lane. The FastQC in the middle plot looks fine. It is not amazing but not bad either. However, if we run the pipeline without merging, and redo the QC, we can clearly see the poor quality of the lane 2
+
+
+|     Undetermined diagnostic plot    |  QC with merging                  | QC without merging                 |
+:------------------------------------:|:---------------------------------:|:-----------------------------------:
+|   ![](https://tinyurl.com/ywmuypfd) | ![](https://tinyurl.com/3fezn5ve) | ![](https://tinyurl.com/yd85ecca)  |
+
+(Note: this was project B5055°
 
